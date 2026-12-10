@@ -15,7 +15,7 @@ function validateTask(req, res, next){
     }
 
     //description is optional, must be string
-    if(description !== undefined && typeof descritpion !== 'string'){
+    if(description !== undefined && typeof description !== 'string'){
         return res.status(400).json({error: 'Description must be a string'}); 
     }
 
