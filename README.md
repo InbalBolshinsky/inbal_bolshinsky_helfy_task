@@ -8,29 +8,6 @@ A full-stack task manager with an endless carousel, built with Node.js/Express a
 - **Frontend:** React (Vite), plain CSS
 - **Storage:** in-memory array (no database)
 
-## Project structure
-
-```
-task-manager/
-├── backend/
-│   ├── middleware/
-│   │   ├── validateTask.js    # input validation
-│   │   └── errorHandler.js    # global error handler
-│   ├── routes/
-│   │   └── tasks.js           # all task endpoints
-│   └── server.js              # app setup, runs on port 4000
-└── frontend/
-    └── src/
-        ├── components/
-        │   ├── TaskList.jsx    # endless carousel
-        │   ├── TaskItem.jsx    # single task card
-        │   ├── TaskForm.jsx    # create / edit form
-        │   └── TaskFilter.jsx  # All / Completed / Pending
-        ├── services/
-        │   └── api.js          # all requests to the backend
-        └── App.jsx             # main state and logic
-```
-
 ## How to run
 
 You need Node.js installed. Run the backend and frontend in two separate terminals.
@@ -104,11 +81,14 @@ Open the address shown in the terminal (usually http://localhost:5173)
 
 ## Time spent
 
-| Part               | Time    |
-| ------------------ | ------- |
-| Backend            | ~1h 20m |
-| Frontend           | ~2h     |
-| Styling and README | ~40m    |
+| Part                               | Time    |
+| ---------------------------------- | ------- |
+| Reading the assignment and setup   | ~15m    |
+| Backend                            | ~1h 15m |
+| Frontend (components and carousel) | ~1h 20m |
+| Styling                            | ~30m    |
+| Testing, debugging and README      | ~40m    |
+| **Total**                    | ~4h     |
 
 ## Resources
 
