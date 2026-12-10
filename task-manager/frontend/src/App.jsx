@@ -105,10 +105,6 @@ function App() {
 
       {error && <p className="error">{error}</p>}
 
-      {!loading && filteredTasks.length === 0 && (
-        <p className="empty-message">No tasks to show</p>
-      )}
-
       {!loading && (
         <TaskList
           tasks={filteredTasks}
