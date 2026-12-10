@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
-import { getTasks, createTask, updateTask, toggleTask, deleteTask } from './services/api';
-import TaskList from './components/TaskList';
-import TaskForm from './components/TaskForm';
-import TaskFilter from './components/TaskFilter';
-import './App.css';
+import { getTasks, createTask, updateTask, toggleTask, deleteTask } from '../services/api';
+import TaskList from '../components/TaskList';
+import TaskForm from '../components/TaskForm';
+import TaskFilter from '../components/TaskFilter';
+import '../styles/App.css';
 
 function App() {
   const [tasks, setTasks] = useState([]);
