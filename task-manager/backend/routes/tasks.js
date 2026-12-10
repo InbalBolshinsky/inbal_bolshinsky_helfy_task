@@ -55,7 +55,7 @@ router.delete('/:id', (req, res) => {
     }
 
     const deletedTask = tasks[index];
-    task.splice(index, 1);
+    tasks.splice(index, 1);
 
     res.status(200).json(deletedTask);
 });

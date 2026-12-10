@@ -1,7 +1,7 @@
 // handle any errors that happen in the app
 
 function errorHandler(err, req, res, next){
-    console.log('err');
+    console.log(err);
 
     // if the client sent a json that can't be parsed
     if(err.type === 'entity.parse.failed'){
